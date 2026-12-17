@@ -1,2 +1,33 @@
-# kant-til
-# kant-til
+# KANT Private LLM Engineer TIL
+
+**KANT Private LLM Engineer 부트캠프** 기간 동안 매일 학습한 개념, 실습, 트러블슈팅을 정리하는 TIL(Today I Learned) 저장소입니다.
+
+## 디렉터리 구조
+
+```text
+kant-til/
+├── README.md                      # 저장소 소개 및 월별 TIL 목차
+├── AGENTS.md                      # 작성·보안·목차 관리 규칙
+├── templates/
+│   └── til-template.md            # 일일 TIL 기본 템플릿
+├── .agents/
+│   └── skills/
+│       ├── til-write/SKILL.md     # 일일 TIL 작성·보강 및 목차 갱신 스킬
+│       └── til-review/SKILL.md    # 문서 퇴고·보안 점검·목차 동기화 스킬
+└── til/
+    └── YYYY-MM/
+        ├── YYYY-MM-DD.md          # 일일 TIL 문서
+        └── assets/                # 이미지 첨부 시 사용 (YYYY-MM-DD-<desc>.png)
+```
+
+## 작성 원칙
+
+- **하루 1파일**: `til/YYYY-MM/YYYY-MM-DD.md` 형식으로 기록합니다.
+- **문제 해결 & 의사결정 중심**: 단순 개념 나열을 넘어 배경, 트레이드오프, 문제 해결 과정(문제 → 원인 → 해결 → 결과)을 남깁니다.
+- **공개 안전성**: API 키·토큰·내부 주소 등 민감정보를 제외하고, 학습 내용을 본인의 언어로 재구성합니다.
+
+## TIL 목차
+
+<!-- TIL-INDEX:START -->
+_아직 작성된 TIL이 없습니다. 첫 TIL을 작성하면 월별(최신순) 목차가 이곳에 자동으로 추가됩니다._
+<!-- TIL-INDEX:END -->
