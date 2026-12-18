@@ -33,5 +33,6 @@ kant-til/
 
 | 날짜 | 제목 | 태그 |
 | --- | --- | --- |
+| 2026-12-18 | [Git 동작 원리, 커밋·브랜치 워크플로우 및 변경 되돌리기](til/2026-12/2026-12-18.md) | `git`, `version-control`, `dvcs`, `workflow`, `branch` |
 | 2026-12-17 | [리눅스 기본 커맨드와 Git 버전 관리 기초](til/2026-12/2026-12-17.md) | `linux`, `git`, `github`, `version-control` |
 <!-- TIL-INDEX:END -->
