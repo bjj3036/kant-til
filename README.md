@@ -33,6 +33,7 @@ kant-til/
 
 | 날짜 | 제목 | 태그 |
 | --- | --- | --- |
+| 2026-12-22 | [AI Literacy 및 Python 기초 (문자열·반복문)](til/2026-12/2026-12-22.md) | `ai-literacy`, `deep-learning`, `gan`, `llm`, `transformer`, `python` |
 | 2026-12-21 | [Git·GitHub 원격 저장소·PR 및 AI Literacy 기초](til/2026-12/2026-12-21.md) | `git`, `github`, `pull-request`, `gitignore`, `ai-literacy`, `llm` |
 | 2026-12-18 | [Git 동작 원리, 커밋·브랜치 워크플로우 및 변경 되돌리기](til/2026-12/2026-12-18.md) | `git`, `version-control`, `dvcs`, `workflow`, `branch` |
 | 2026-12-17 | [리눅스 기본 커맨드와 Git 버전 관리 기초](til/2026-12/2026-12-17.md) | `linux`, `git`, `github`, `version-control` |
