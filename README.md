@@ -33,6 +33,7 @@ kant-til/
 
 | 날짜 | 제목 | 태그 |
 | --- | --- | --- |
+| 2026-12-23 | [임베딩 기법, 프롬프트 엔지니어링·프롬프팅 패턴 및 벡터 기초](til/2026-12/2026-12-23.md) | `embedding`, `prompt-engineering`, `rtccf`, `prompting`, `chain-of-thought`, `vector` |
 | 2026-12-22 | [AI Literacy 및 Python 기초 (문자열·반복문)](til/2026-12/2026-12-22.md) | `ai-literacy`, `deep-learning`, `gan`, `llm`, `transformer`, `python` |
 | 2026-12-21 | [Git·GitHub 원격 저장소·PR 및 AI Literacy 기초](til/2026-12/2026-12-21.md) | `git`, `github`, `pull-request`, `gitignore`, `ai-literacy`, `llm` |
 | 2026-12-18 | [Git 동작 원리, 커밋·브랜치 워크플로우 및 변경 되돌리기](til/2026-12/2026-12-18.md) | `git`, `version-control`, `dvcs`, `workflow`, `branch` |
