@@ -33,6 +33,7 @@ kant-til/
 
 | 날짜 | 제목 | 태그 |
 | --- | --- | --- |
+| 2026-12-24 | [벡터의 차, 스칼라곱 성질 및 내적](til/2026-12/2026-12-24.md) | `vector`, `linear-algebra`, `scalar-multiplication`, `dot-product` |
 | 2026-12-23 | [임베딩 기법, 프롬프트 엔지니어링·프롬프팅 패턴 및 벡터 기초](til/2026-12/2026-12-23.md) | `embedding`, `prompt-engineering`, `rtccf`, `prompting`, `chain-of-thought`, `vector` |
 | 2026-12-22 | [AI Literacy 및 Python 기초 (문자열·반복문)](til/2026-12/2026-12-22.md) | `ai-literacy`, `deep-learning`, `gan`, `llm`, `transformer`, `python` |
 | 2026-12-21 | [Git·GitHub 원격 저장소·PR 및 AI Literacy 기초](til/2026-12/2026-12-21.md) | `git`, `github`, `pull-request`, `gitignore`, `ai-literacy`, `llm` |
