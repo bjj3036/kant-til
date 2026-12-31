@@ -33,6 +33,7 @@ kant-til/
 
 | 날짜 | 제목 | 태그 |
 | --- | --- | --- |
+| 2026-12-31 | [지수·로그·삼각함수 미분, 다변수 연쇄법칙·오차역전파 및 해석적·수치적 미분 실습](til/2026-12/2026-12-31.md) | `calculus`, `chain-rule`, `backpropagation`, `numerical-differentiation`, `gradient-check`, `mse` |
 | 2026-12-30 | [NumPy 행렬 크기(shape) 변환·브로드캐스팅 및 미분과 경사하강법](til/2026-12/2026-12-30.md) | `numpy`, `broadcasting`, `calculus`, `derivative`, `chain-rule`, `gradient-descent` |
 | 2026-12-29 | [행렬 연산과 딥러닝](til/2026-12/2026-12-29.md) | `linear-algebra`, `matrix`, `transpose`, `rank`, `deep-learning`, `neural-network` |
 | 2026-12-28 | [벡터, 내적, 노름, 코사인 유사도와 NumPy 실습](til/2026-12/2026-12-28.md) | `numpy`, `vector`, `linear-algebra`, `dot-product`, `norm`, `cosine-similarity` |
