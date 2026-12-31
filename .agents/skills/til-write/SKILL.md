@@ -64,15 +64,28 @@ KANT Private LLM Engineer 부트캠프의 일일 TIL 문서를 작성(또는 당
 
 ### 5. `README.md` 목차 동기화
 - 루트 `README.md`의 `<!-- TIL-INDEX:START -->` 와 `<!-- TIL-INDEX:END -->` 사이를 업데이트한다.
-- 월별 소제목(`### YYYY-MM`)은 **최신 월이 위에 오도록 내림차순**으로 정렬한다.
+- 월별 소제목은 **최신 월이 위에 오도록 내림차순**으로 정렬한다.
+- **월별 토글 규칙**:
+  - 가장 최근 월(최신 월)은 `### YYYY-MM` 소제목으로 기본 펼침 유지한다.
+  - 이전 월은 `<details><summary><strong>YYYY-MM</strong> (N개)</summary>` 토글로 접어두고, 표가 정상 렌더링되도록 `</summary>` 바로 아래와 `</details>` 바로 위에 빈 줄을 1줄씩 둔다.
+  - 새 월이 추가되면 직전 최신 월을 `<details>` 토글로 접고 글 개수(`N개`)를 표기한다.
 - 같은 월 안의 행도 **최신 날짜가 위에 오도록 내림차순**으로 정렬한다.
 - 표 형식:
   ```markdown
-  ### 2026-12
+  ### 2027-01
 
   | 날짜 | 제목 | 태그 |
   | --- | --- | --- |
-  | 2026-12-17 | [vLLM 서빙 구조와 PagedAttention 원리](til/2026-12/2026-12-17.md) | `llm-serving`, `gpu-infra`, `benchmark` |
+  | 2027-01-02 | [vLLM 서빙 구조와 PagedAttention 원리](til/2027-01/2027-01-02.md) | `llm-serving`, `gpu-infra`, `benchmark` |
+
+  <details>
+  <summary><strong>2026-12</strong> (10개)</summary>
+
+  | 날짜 | 제목 | 태그 |
+  | --- | --- | --- |
+  | 2026-12-31 | [제목](til/2026-12/2026-12-31.md) | `calculus`, `deep-learning` |
+
+  </details>
   ```
 - 아직 기록이 없음을 알리는 안내 문구(`_아직 작성된 TIL이 없습니다._` 등)가 있으면 제거하고 테이블로 교체한다.
 - 기존 당일 파일을 보강하여 `title`이나 `tags`가 바뀌었다면 해당 행을 갱신한다.

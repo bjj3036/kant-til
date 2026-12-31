@@ -68,6 +68,7 @@
 - 새 TIL을 생성하거나 기존 TIL의 `title`/`tags`가 변경되면 루트 `README.md`의 월별 목차 테이블을 함께 업데이트한다.
 - `README.md` 목차는 `<!-- TIL-INDEX:START -->` 와 `<!-- TIL-INDEX:END -->` 마커 사이에서 관리한다.
 - 정렬 기준: **월별 최신순(내림차순)**, 같은 월 내부도 **날짜 최신순(내림차순)**으로 유지한다.
+- 월별 표시 방식: **최신 월**은 `### YYYY-MM` 소제목으로 펼쳐두고, **이전 월**은 GitHub 토글(`<details><summary><strong>YYYY-MM</strong> (N개)</summary> ... </details>`)로 접어둔다 (`</summary>` 바로 아래 빈 줄 1줄 유지).
 - 컬럼 형식: `| 날짜 | 제목 | 태그 |` (제목은 `til/YYYY-MM/YYYY-MM-DD.md` 상대 링크로 연결).
 
 ## 6. Git 작업 범위

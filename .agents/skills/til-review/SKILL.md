@@ -51,6 +51,7 @@ description: >-
    - `til/` 아래의 모든 TIL 파일이 `README.md`의 `<!-- TIL-INDEX:START -->` ~ `<!-- TIL-INDEX:END -->` 사이에 누락 없이 등록되어 있는가?
    - 각 행의 링크 경로, `title`, `tags`가 실제 파일의 frontmatter와 일치하는가?
    - 월별 및 월 내부 날짜가 모두 **최신순(내림차순)**으로 정렬되어 있는가?
+   - 최신 월은 `### YYYY-MM`으로 펼쳐져 있고, 이전 월은 `<details><summary><strong>YYYY-MM</strong> (N개)</summary>` 토글로 접혀 있으며 글 개수(`N개`)와 빈 줄이 정확한가?
 
 ### 3. 결과 보고 및 반영
 - 점검 결과를 아래 3단계로 나누어 간결하게 보고한다:
