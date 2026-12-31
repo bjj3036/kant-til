@@ -12,6 +12,7 @@
   - Markdown 참조는 상대 경로 사용: `![설명](./assets/2026-12-17-architecture.png)`
   - 이미지가 없는 날에는 빈 `assets/` 디렉터리를 만들지 않는다.
 - **템플릿**: `templates/til-template.md`
+- **표준 태그 레지스트리**: 루트 `TAGS.md` (Single Source of Truth)
 - **목차(인덱스)**: 루트 `README.md`의 월별(최신순) TIL 목차 테이블
 
 ## 2. 날짜 조회 규칙 (필수)
@@ -27,7 +28,7 @@
 - **YAML Frontmatter (필수)**:
   - `date`: `YYYY-MM-DD`
   - `title`: 하루의 핵심 학습 주제를 드러내는 구체적 제목
-  - `tags`: 소문자 kebab-case 중심의 기술 태그 배열 (3~6개 권장, 예: `[private-llm, rag, quantization, vllm]`)
+  - `tags`: 루트 `TAGS.md`에 등록된 소문자 kebab-case **표준 태그(Canonical Tag)** 배열 (2~4개 권장, 최대 5개, 예: `[rag, vector-db, llm-serving, benchmark]`). 세부 키워드를 임의로 태그화하지 않으며, 신규 태그가 필요하면 사용자 확인 후 `TAGS.md`에 먼저 등록한다.
   - `summary`: 포트폴리오·목차 재활용을 위한 한 줄 핵심 요약 (무엇을 왜 다뤘는지 / 핵심 결과)
 - **필수 섹션**:
   1. `## 학습 목표`
@@ -78,5 +79,6 @@
 
 ## 7. 사용 가능한 Workspace Skills
 
-- `til-write` (`.agents/skills/til-write/SKILL.md`): 메모·키워드·대화 내용을 바탕으로 일일 TIL 생성 또는 당일 파일 보강 + `README.md` 목차 갱신
+- `til-write` (`.agents/skills/til-write/SKILL.md`): 메모·키워드·대화 내용을 바탕으로 일일 TIL 생성 또는 당일 파일 보강 + `README.md` 목차 갱신 (`TAGS.md` 표준 태그 준수)
 - `til-review` (`.agents/skills/til-review/SKILL.md`): 기존 TIL 문서의 가독성·포트폴리오 관점 보강점·민감정보/저작권·`README.md` 정합성 점검
+- `til-tags` (`.agents/skills/til-tags/SKILL.md`): `TAGS.md` 기준 태그 현황 감사, 기존 TIL 태그 일괄 정규화, 태그 추가/병합/폐기, 포트폴리오 작성용 태그 기반 TIL 추출

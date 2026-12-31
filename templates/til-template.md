@@ -1,7 +1,8 @@
 ---
 date: YYYY-MM-DD
 title: 오늘의 핵심 학습 주제
-tags: [private-llm, topic-tag]
+# tags는 루트 TAGS.md의 표준 태그(Canonical Tag) 중에서 2~4개(최대 5개) 선택
+tags: [llm-serving, quantization]
 summary: 무엇을 왜 학습했고 어떤 핵심 인사이트/결과를 얻었는지 한 줄 요약
 ---
 

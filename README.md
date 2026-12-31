@@ -8,12 +8,14 @@
 kant-til/
 ├── README.md                      # 저장소 소개 및 월별 TIL 목차
 ├── AGENTS.md                      # 작성·보안·목차 관리 규칙
+├── TAGS.md                        # 포트폴리오 연동 표준 태그 레지스트리
 ├── templates/
 │   └── til-template.md            # 일일 TIL 기본 템플릿
 ├── .agents/
 │   └── skills/
 │       ├── til-write/SKILL.md     # 일일 TIL 작성·보강 및 목차 갱신 스킬
-│       └── til-review/SKILL.md    # 문서 퇴고·보안 점검·목차 동기화 스킬
+│       ├── til-review/SKILL.md    # 문서 퇴고·보안 점검·목차 동기화 스킬
+│       └── til-tags/SKILL.md      # 표준 태그 감사·정규화·포트폴리오 추출 스킬
 └── til/
     └── YYYY-MM/
         ├── YYYY-MM-DD.md          # 일일 TIL 문서
@@ -33,14 +35,14 @@ kant-til/
 
 | 날짜 | 제목 | 태그 |
 | --- | --- | --- |
-| 2026-12-31 | [지수·로그·삼각함수 미분, 다변수 연쇄법칙·오차역전파 및 해석적·수치적 미분 실습](til/2026-12/2026-12-31.md) | `calculus`, `chain-rule`, `backpropagation`, `numerical-differentiation`, `gradient-check`, `mse` |
-| 2026-12-30 | [NumPy 행렬 크기(shape) 변환·브로드캐스팅 및 미분과 경사하강법](til/2026-12/2026-12-30.md) | `numpy`, `broadcasting`, `calculus`, `derivative`, `chain-rule`, `gradient-descent` |
-| 2026-12-29 | [행렬 연산과 딥러닝](til/2026-12/2026-12-29.md) | `linear-algebra`, `matrix`, `transpose`, `rank`, `deep-learning`, `neural-network` |
-| 2026-12-28 | [벡터, 내적, 노름, 코사인 유사도와 NumPy 실습](til/2026-12/2026-12-28.md) | `numpy`, `vector`, `linear-algebra`, `dot-product`, `norm`, `cosine-similarity` |
-| 2026-12-24 | [벡터의 차, 스칼라곱 성질 및 내적](til/2026-12/2026-12-24.md) | `vector`, `linear-algebra`, `scalar-multiplication`, `dot-product` |
-| 2026-12-23 | [임베딩 기법, 프롬프트 엔지니어링·프롬프팅 패턴 및 벡터 기초](til/2026-12/2026-12-23.md) | `embedding`, `prompt-engineering`, `rtccf`, `prompting`, `chain-of-thought`, `vector` |
-| 2026-12-22 | [AI Literacy 및 Python 기초 (문자열·반복문)](til/2026-12/2026-12-22.md) | `ai-literacy`, `deep-learning`, `gan`, `llm`, `transformer`, `python` |
-| 2026-12-21 | [Git·GitHub 원격 저장소·PR 및 AI Literacy 기초](til/2026-12/2026-12-21.md) | `git`, `github`, `pull-request`, `gitignore`, `ai-literacy`, `llm` |
-| 2026-12-18 | [Git 동작 원리, 커밋·브랜치 워크플로우 및 변경 되돌리기](til/2026-12/2026-12-18.md) | `git`, `version-control`, `dvcs`, `workflow`, `branch` |
-| 2026-12-17 | [리눅스 기본 커맨드와 Git 버전 관리 기초](til/2026-12/2026-12-17.md) | `linux`, `git`, `github`, `version-control` |
+| 2026-12-31 | [지수·로그·삼각함수 미분, 다변수 연쇄법칙·오차역전파 및 해석적·수치적 미분 실습](til/2026-12/2026-12-31.md) | `calculus`, `deep-learning` |
+| 2026-12-30 | [NumPy 행렬 크기(shape) 변환·브로드캐스팅 및 미분과 경사하강법](til/2026-12/2026-12-30.md) | `numpy`, `calculus`, `deep-learning` |
+| 2026-12-29 | [행렬 연산과 딥러닝](til/2026-12/2026-12-29.md) | `linear-algebra`, `deep-learning`, `numpy` |
+| 2026-12-28 | [벡터, 내적, 노름, 코사인 유사도와 NumPy 실습](til/2026-12/2026-12-28.md) | `linear-algebra`, `numpy` |
+| 2026-12-24 | [벡터의 차, 스칼라곱 성질 및 내적](til/2026-12/2026-12-24.md) | `linear-algebra` |
+| 2026-12-23 | [임베딩 기법, 프롬프트 엔지니어링·프롬프팅 패턴 및 벡터 기초](til/2026-12/2026-12-23.md) | `embedding`, `prompt-engineering`, `linear-algebra` |
+| 2026-12-22 | [AI Literacy 및 Python 기초 (문자열·반복문)](til/2026-12/2026-12-22.md) | `deep-learning`, `llm`, `transformer`, `python` |
+| 2026-12-21 | [Git·GitHub 원격 저장소·PR 및 AI Literacy 기초](til/2026-12/2026-12-21.md) | `git`, `llm` |
+| 2026-12-18 | [Git 동작 원리, 커밋·브랜치 워크플로우 및 변경 되돌리기](til/2026-12/2026-12-18.md) | `git` |
+| 2026-12-17 | [리눅스 기본 커맨드와 Git 버전 관리 기초](til/2026-12/2026-12-17.md) | `linux`, `git` |
 <!-- TIL-INDEX:END -->
